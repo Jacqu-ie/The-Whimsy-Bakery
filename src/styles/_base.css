@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Sour Gummy", sans-serif;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+a {
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+:root {
+  --color-background: #fcf5eb;
+  --color-text: #4c121a;
+  --color-accent: #d20062;
+  --color-pink-background: #fac4d2;
+  --color-blue-background: #cce8ef;
+}

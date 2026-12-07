@@ -1,0 +1,45 @@
+.l-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: var(--color-background);
+}
+/* Dentelle */
+
+.l-header-dentelle {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  transform: translateY(95%);
+  display: block;
+}
+.l-adress {
+  background-color: var(--color-pink-background);
+  display: flex;
+  padding: 1.5rem;
+  flex-direction: column;
+
+  gap: 2rem;
+}
+
+/* Positionne les images décoratives aux bords sans perturber la mise en page flex. */
+.l-adress {
+  position: relative;
+}
+
+.l-reservation {
+  margin: 20rem;
+  display: flex;
+  min-width: 23.4375rem;
+  padding: 1.5rem;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 2rem;
+  border: 34px solid var(--color-blue-background);
+  background: var(--color-background);
+}

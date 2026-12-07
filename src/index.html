@@ -1,13 +1,266 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parcel Vanilla App</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>The Whimsy Bakery</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <h1>Parcel Vanilla App</h1>
-    <p>Edit <code>src/index.html</code> to get started!</p>
+    <header class="l-header">
+      <!-- Logo du site, affiché dans l'en-tête. -->
+      <img src="img/logo-line.svg" class="header-logo" alt="logo" />
+
+      <!-- Navigation partagée : en ligne sur grand écran, en sidebar sur mobile. -->
+      <nav class="header-navigation" id="header-navigation">
+        <a href="#">Menu</a>
+        <a href="#">À propos</a>
+        <a href="#">Horaires</a>
+        <a href="#">Réservation</a>
+        <a href="#">Commande</a>
+      </nav>
+      <!-- aria-label nomme l'action du bouton pour les lecteurs d'écran. -->
+      <button
+        class="header-burger"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="header-navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <!-- aria-label explique aux lecteurs d'écran que ce bouton referme la sidebar. -->
+      <button
+        class="header-menu-backdrop"
+        type="button"
+        aria-label="Fermer le menu"
+      ></button>
+
+      <!-- Décoration placée sous l'en-tête. -->
+      <img src="img/dentelle.svg" class="l-header-dentelle" alt="dentelle" />
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <div class="l-hero hero">
+        <div class="hero-content">
+          <img
+            class="hero-img"
+            src="img/hero.png"
+            alt="image de fond d'un cupcake rose"
+          />
+          <img
+            class="hero-logo"
+            src="img/logo-3-lines.svg"
+            alt="The Whimsy Bakery logo"
+          />
+          <a class="btn-reservation" href="#">Réserver une table</a>
+        </div>
+      </div>
+      <!-- adress section -->
+      <article class="l-adress">
+        <img
+          class="adress-drip adress-drip-top"
+          src="img/coulure-haut.svg"
+          alt=""
+        />
+        <img
+          class="adress-map"
+          src="img/map-image.png"
+          alt="Carte de l'emplacement de la boulangerie"
+        />
+        <div class="adress-content">
+          <div class="adress-adress">
+            <h2 class="adress-title">Adresse</h2>
+            <p class="adress-text">Rue des Rosiers, 75004 Paris</p>
+          </div>
+          <div class="adress-horaires">
+            <h2 class="adress-title">Horaires</h2>
+            <p>Lundi : Fermé</p>
+            <p>Mardi à Dimanche : 09h00 à 22h00</p>
+          </div>
+        </div>
+        <img
+          class="adress-drip adress-drip-bottom"
+          src="img/coulure-bas.svg"
+          alt=""
+        />
+      </article>
+
+      <!-- Section de réservation et titre associé. -->
+      <section class="l-reservation">
+        <!-- Titre de la réservation. -->
+        <h2 class="reservation-title">Réserver une table</h2>
+
+        <!-- Formulaire de réservation. -->
+        <form class="reservation-form" action="#" method="post">
+          <!-- Groupe des coordonnées de la personne. -->
+          <div class="reservation-fields">
+            <!-- Champ de saisie du nom. -->
+            <div class="reservation-field">
+              <label class="reservation-label" for="name"> Nom </label>
+              <input
+                class="reservation-input"
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Camille Martin"
+                required
+              />
+            </div>
+
+            <!-- Champ de saisie de l'adresse e-mail. -->
+            <div class="reservation-field">
+              <label class="reservation-label" for="email"> E-mail </label>
+              <input
+                class="reservation-input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="camille@exemple.ch"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Groupe des détails de réservation. -->
+          <div class="reservation-details">
+            <!-- Champ de sélection de la date. -->
+            <div class="reservation-field">
+              <label class="reservation-label" for="date"> Date </label>
+              <input
+                class="reservation-input"
+                type="date"
+                id="date"
+                name="date"
+                required
+              />
+            </div>
+
+            <!-- Champ de sélection de l'heure. -->
+            <div class="reservation-field">
+              <label class="reservation-label" for="time"> Heure </label>
+              <input
+                class="reservation-input"
+                type="time"
+                id="time"
+                name="time"
+                value="19:00"
+                required
+              />
+            </div>
+
+            <!-- Champ de sélection du nombre de personnes. -->
+            <div class="reservation-field">
+              <label class="reservation-label" for="guests"> Personnes </label>
+              <input
+                class="reservation-input"
+                type="number"
+                id="guests"
+                name="guests"
+                min="1"
+                value="2"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Bouton d'envoi du formulaire. -->
+          <button class="reservation-button" type="submit">Réserver</button>
+        </form>
+      <!-- Menu section -->
+      <section class="l-menu menu">
+        <article class="card">
+          <img class="card-img" src="img/cake.png" alt="" />
+          <h3 class="card-title">Cupcake</h3>
+          <p class="card-description">description</p>
+          <p class="card-price">€</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="l-footer footer">
+      <img src="img/dentelle-rose.svg" class="footer-dentelle" alt="dentelle" />
+      <div class="footer-content">
+        <!-- Adresse-->
+        <div class="footer-content-text">
+          <h3 class="footer-content-text-title">Adresse</h3>
+          <p class="footer-content-text-description">
+            Rue des Rosiers, 75004 Paris
+          </p>
+        </div>
+        <!-- Horaires -->
+        <div class="footer-content-text">
+          <h3 class="footer-content-text-title">Horaires</h3>
+          <p class="footer-content-text-description">Lundi : Fermé</p>
+          <p class="footer-content-text-description">
+            Mardi - Dimanche : 9h - 22h
+          </p>
+        </div>
+        <!-- Contact -->
+        <div class="footer-content-text">
+          <h3 class="footer-content-text-title">Contact</h3>
+          <a class="footer-content-link" href="tel:+33123456789"
+            ><img
+              class="footer-content-link-icon"
+              src="img/telephone.png"
+              alt="Téléphone"
+            />+33 1 23 45 67 89</a
+          >
+          <a
+            class="footer-content-link"
+            href="mailto:contact@thewhimsybakery.com"
+            ><img
+              class="footer-content-link-icon"
+              src="img/mail.png"
+              alt="Email"
+            />contact@thewhimsybakery.com</a
+          >
+          <!-- Réseaux sociaux -->
+          <div class="footer-content-social">
+            <a href="#"
+              ><img
+                class="footer-content-link-icon"
+                src="img/tiktok.png"
+                alt="TikTok"
+            /></a>
+            <a href="#"
+              ><img
+                class="footer-content-link-icon"
+                src="img/instagram.png"
+                alt="Instagram"
+            /></a>
+            <a href="#"
+              ><img
+                class="footer-content-link-icon"
+                src="img/facebook.png"
+                alt="Facebook"
+            /></a>
+            <a href="#"
+              ><img
+                class="footer-content-link-icon"
+                src="img/youtube.png"
+                alt="YouTube"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Charge les interactions du bouton burger et de la sidebar. -->
+    <script src="script.js" defer></script>
   </body>
 </html>
