@@ -1,0 +1,23 @@
+.btn-reservation {
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  padding: 16px 24px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 32px;
+  background: var(--accent, #d20062);
+  color: var(--background, #fcf5eb);
+  width: 70%;
+  max-width: 400px;
+}
+
+@media (min-width: 1024px) {
+  .btn-reservation {
+    top: 80%;
+    width: 35%;
+    max-width: none;
+  }
+}

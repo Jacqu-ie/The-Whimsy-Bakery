@@ -37,8 +37,10 @@
 
   .hero-img {
     height: auto;
-    object-fit: fill;
-    object-position: 50% 50%;
+    min-height: 70vh;
+    max-height: 85vh;
+    object-fit: cover;
+    object-position: center;
   }
 
   .hero-logo {
