@@ -1,10 +1,10 @@
 @import "_base.css";
 @import "_layout.css";
-@import "_header.css";
+@import "modules/_header.css";
 @import "modules/_hero.css";
-@import "modules/_btn.css";
-@import "_footer.css";
-@import "modules/_adress.css";
-@import "modules/_reservation.css";
+@import "modules/_footer.css";
 @import "modules/_card.css";
-@import "modules/_menu.css";
+@import "modules/_fmenu.css";
+@import "reservations.css";
+@import "modules/_btn.css";
+@import "modules/_adress.css";
