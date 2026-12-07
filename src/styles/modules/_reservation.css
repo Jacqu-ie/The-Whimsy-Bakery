@@ -1,0 +1,65 @@
+.reservation-form-container {
+  display: flex;
+  padding: 0.86775rem;
+  flex-direction: column;
+  gap: 1.08469rem;
+  background: var(--color-background);
+  border-radius: 1.06131rem;
+  border: 18.043px solid #cce8ef;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.796rem;
+  align-self: stretch; /* Espace les groupes de champs et le bouton de 2rem. */
+}
+
+.reservation-input {
+  display: flex;
+  height: 1.592rem;
+  padding: 0 0.53069rem;
+  align-items: center;
+
+  width: 100%; /* Étend le champ sur toute la largeur disponible. */
+
+  -webkit-appearance: none; /* Retire le style natif dans les navigateurs WebKit. */
+  appearance: none; /* Retire le style natif du navigateur. */
+  border: none; /* Supprime la bordure native. */
+  border-radius: 2rem; /* Arrondit les coins du champ. */
+  background: var(
+    --color-pink-background,
+    #fac4d2
+  ); /* Applique le fond rose. */
+  color: var(--color-text); /* Applique la couleur du texte des champs. */
+}
+
+/* Cible le texte indicatif affiché avant la saisie dans le champ. */
+.reservation-input::placeholder {
+  color: var(--color-text); /* Aligne la couleur du placeholder sur le texte. */
+  opacity: 1; /* Empêche le navigateur d'atténuer le placeholder. */
+}
+.reservation-label {
+  font-size: 0.875rem;
+  line-height: 140%; /* 1.225rem */
+}
+
+.reservation-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 110%; /* 2.2rem */
+}
+
+.reservation-button {
+  padding: 0.53069rem 0.796rem;
+  width: fit-content; /* Limite la largeur au texte et au padding du bouton. */
+
+  border: none; /* Supprime le contour natif du bouton. */
+  border-radius: 2rem; /* Arrondit les coins du bouton. */
+  background: var(--color-accent); /* Applique le rose d'accent du thème. */
+  color: var(
+    --color-pink-background
+  ); /* Colore le texte avec le rose clair du thème. */
+}
