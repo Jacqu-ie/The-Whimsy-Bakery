@@ -39,6 +39,18 @@
 /* Positionne les images décoratives aux bords sans perturber la mise en page flex. */
 .l-adress {
   position: relative;
+  display: flex;
+  padding: 1.5rem;
+
+  gap: 2rem;
+}
+@media (min-width: 1024px) {
+  .l-adress {
+    flex-direction: row;
+    padding: 4rem;
+    align-items: center;
+    gap: 4.0625rem;
+  }
 }
 
 .l-reservation {
