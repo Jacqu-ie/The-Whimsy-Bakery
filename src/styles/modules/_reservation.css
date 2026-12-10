@@ -1,11 +1,21 @@
 .reservation-form-container {
   display: flex;
+  width: 100%;
+  min-width: 12rem;
   padding: 0.86775rem;
   flex-direction: column;
   gap: 1.08469rem;
   background: var(--color-background);
   border-radius: 1.06131rem;
-  border: 18.043px solid #cce8ef;
+  border: 18.043px solid var(--color-blue-background);
+}
+@media (min-width: 1024px) {
+  .reservation-form-container {
+    padding: 3.48138rem;
+    gap: 1.74069rem;
+    border-radius: 1.74069rem;
+    border: 33.943px solid var(--color-blue-background);
+  }
 }
 
 .reservation-form {
@@ -14,6 +24,12 @@
   align-items: stretch;
   gap: 0.796rem;
   align-self: stretch; /* Espace les groupes de champs et le bouton de 2rem. */
+}
+
+@media (min-width: 1024px) {
+  .reservation-form {
+    gap: 1.3055rem;
+  }
 }
 
 .reservation-input {
@@ -34,6 +50,13 @@
   ); /* Applique le fond rose. */
   color: var(--color-text); /* Applique la couleur du texte des champs. */
 }
+@media (min-width: 1024px) {
+  .reservation-input {
+    height: 2.611rem;
+    padding: 0 0.87031rem;
+    font-size: 0.76156rem;
+  }
+}
 
 /* Cible le texte indicatif affiché avant la saisie dans le champ. */
 .reservation-input::placeholder {
@@ -41,8 +64,14 @@
   opacity: 1; /* Empêche le navigateur d'atténuer le placeholder. */
 }
 .reservation-label {
-  font-size: 0.875rem;
+  font-size: 0.75rem;
   line-height: 140%; /* 1.225rem */
+}
+
+@media (min-width: 1024px) {
+  .reservation-label {
+    font-size: 0.97913rem;
+  }
 }
 
 .reservation-title {
@@ -50,6 +79,11 @@
   font-size: 2rem;
   font-weight: 700;
   line-height: 110%; /* 2.2rem */
+}
+@media (min-width: 1024px) {
+  .reservation-title {
+    font-size: 3rem;
+  }
 }
 
 .reservation-button {
