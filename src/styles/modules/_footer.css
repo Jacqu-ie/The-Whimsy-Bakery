@@ -1,6 +1,5 @@
 .footer {
   background: var(--color-pink-background);
-  background: var(--surface-pink, #fac4d2);
   padding: 0 0 4rem 0;
 }
 
