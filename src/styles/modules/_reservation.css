@@ -71,6 +71,14 @@
   background: var(--color-pink-background);
   color: var(--color-accent);
 }
+.reservation {
+  position: relative;
+}
+.reservation-cakes-banner {
+  position: absolute;
+  bottom: -3rem;
+  max-height: 8rem;
+}
 
 @media (min-width: 1024px) {
   .reservation-form-container {
@@ -92,5 +100,9 @@
   .reservation-button {
     align-self: center;
     padding: 0.87031rem 6.3125rem;
+  }
+  .reservation-cakes-banner {
+    max-height: 12rem;
+    bottom: -5rem;
   }
 }
