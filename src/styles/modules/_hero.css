@@ -1,20 +1,18 @@
 .hero {
-  width: 100%;
+  /* Recadre l'image qui remplit la hauteur du hero sur petit écran. */
   overflow: hidden;
 }
 
 .hero-content {
+  /* Sert de repère au positionnement absolu du logo et du bouton. */
   position: relative;
-  width: 100%;
   height: 85vh;
 }
 
 .hero-img {
-  display: block;
-  width: 100%;
   height: 100%;
+  /* Remplit le cadre sans déformer l'image; le surplus est recadré. */
   object-fit: cover;
-  object-position: center;
 }
 
 .hero-logo {
@@ -23,19 +21,23 @@
   top: 40%;
   left: 50%;
   max-width: 300px;
+  /* Centre le logo sur le point défini par top et left. */
   transform: translate(-50%, -50%);
 }
 
 @media (min-width: 1024px) {
   .hero {
+    /* Laisse dépasser les éléments superposés au lieu de les couper. */
     overflow: visible;
   }
 
   .hero-content {
+    /* La hauteur suit l'image pour en garder le bord inférieur visible. */
     height: auto;
   }
 
   .hero-img {
+    /* Annule la hauteur mobile pour conserver les proportions naturelles. */
     height: auto;
   }
 
