@@ -26,10 +26,7 @@
   appearance: none; /* Retire le style natif du navigateur. */
   border: none; /* Supprime la bordure native. */
   border-radius: 2rem; /* Arrondit les coins du champ. */
-  background: var(
-    --color-pink-background,
-    #fac4d2
-  ); /* Applique le fond rose. */
+  background: var(--color-pink-background); /* Applique le fond rose. */
   color: var(--color-text); /* Applique la couleur du texte des champs. */
 }
 

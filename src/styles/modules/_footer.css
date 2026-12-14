@@ -1,5 +1,5 @@
 .footer {
-  background: var(--surface-pink, #fac4d2);
+  background: var(--color-pink-background);
 }
 
 .footer-content {
@@ -23,7 +23,7 @@
   font-size: 1rem;
   font-weight: 700;
   line-height: 120%;
-  --color-text: #4c121a;
+  color: var(--color-text);
 }
 
 .footer-content-text-description,

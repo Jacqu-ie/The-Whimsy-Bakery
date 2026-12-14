@@ -36,7 +36,7 @@
   margin: 0;
 }
 .card-price {
-  color: var(--accent, #d20062);
+  color: var(--color-accent);
   font-size: 1.25rem;
 }
 @media (min-width: 768px) {

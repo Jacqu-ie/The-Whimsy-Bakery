@@ -1,6 +1,5 @@
 .menu {
   display: flex;
-  padding: 7rem 1rem;
   flex-direction: column;
   align-items: center;
   gap: 3rem;

@@ -1,5 +1,5 @@
 .about-title {
-  color: var(--accent, #d20062);
+  color: var(--color-accent);
   text-align: center;
 }
 .about-text {
