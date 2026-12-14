@@ -36,6 +36,10 @@ body.menu-open {
   visibility: visible;
 }
 
+.header-navigation a:active {
+  color: var(--color-accent);
+}
+
 /* Présentation verticale des liens dans la sidebar mobile. */
 
 .header-menu-backdrop {
@@ -76,6 +80,10 @@ body.menu-open {
   width: 20px;
   height: 1px;
   background-color: #521c26;
+}
+
+.header-burger:active span {
+  background-color: var(--color-accent);
 }
 
 @media (min-width: 1024px) {
