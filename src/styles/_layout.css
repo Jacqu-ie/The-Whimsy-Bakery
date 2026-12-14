@@ -62,11 +62,6 @@
   flex-shrink: 0;
   align-self: stretch;
   background-image: url("../img/pattern-background.svg");
-  padding: 8rem 4.25rem;
-}
 
-@media (min-width: 1024px) {
-  .l-reservation {
-    padding: 16.21rem 16.21rem;
-  }
+  padding: clamp(8rem, 12vw, 16.5625rem) clamp(4.25rem, 12vw, 16.1875rem);
 }
