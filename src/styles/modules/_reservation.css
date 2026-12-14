@@ -67,6 +67,11 @@
   font-size: 0.75rem;
 }
 
+.reservation-button:active {
+  background: var(--color-pink-background);
+  color: var(--color-accent);
+}
+
 @media (min-width: 1024px) {
   .reservation-form-container {
     padding: 3.48138rem;

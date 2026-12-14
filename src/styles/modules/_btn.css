@@ -14,6 +14,11 @@
   max-width: 400px;
 }
 
+.btn-reservation:active {
+  background: var(--color-background);
+  color: var(--color-accent);
+}
+
 @media (min-width: 1024px) {
   .btn-reservation {
     top: 80%;
