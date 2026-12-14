@@ -11,22 +11,22 @@
   gap: 2rem;
   align-items: center;
   width: 100%;
-  padding: 4rem 2rem;
+  padding: 1rem;
   box-sizing: border-box;
 }
 
 .about-img {
   display: block;
-  width: 6rem;
+  width: clamp(5rem, 12vw, 8rem);
   height: auto;
   margin: 0 auto;
 }
 .about {
-  padding: 0 0 6rem 0;
+  padding: 3rem 0 6rem 0;
 }
 @media (min-width: 1024px) {
   .about-content {
-    padding: 7rem 4rem;
+    padding: 4rem 0;
     max-width: 60rem;
     margin: 0 auto;
   }
