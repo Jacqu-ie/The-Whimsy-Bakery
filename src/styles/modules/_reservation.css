@@ -1,19 +1,26 @@
+/* FORMULAIRE DE RÉSERVATION */
+
 .reservation-form-container {
   display: flex;
+  flex-direction: column;
+  /* Sépare le titre du formulaire. */
+  gap: 1.08rem;
   width: 100%;
   min-width: 12rem;
   padding: 0.86775rem;
-  flex-direction: column;
-  gap: 1.08rem;
   background: var(--color-background);
-  border-radius: 1.06131rem;
-  border: 18.043px solid var(--color-blue-background);
+  border: 1.1276875rem solid var(--color-blue-background);
+  border-radius: 1.0613125rem;
 }
 
 .reservation-form {
   display: flex;
   flex-direction: column;
-  align-items: stretch;
+}
+
+.reservation-input,
+.reservation-button {
+  border: none;
 }
 
 .reservation-input {
@@ -35,27 +42,25 @@
   color: var(--color-text); /* Aligne la couleur du placeholder sur le texte. */
   opacity: 1; /* Empêche le navigateur d'atténuer le placeholder. */
 }
+
 .reservation-label {
   font-size: 0.75rem;
-  line-height: 140%; /* 1.225rem */
+  line-height: 140%;
 }
 
 .reservation-title {
   text-align: center;
   font-size: 2rem;
   font-weight: 700;
-  line-height: 110%; /* 2.2rem */
+  line-height: 110%;
 }
 
 .reservation-button {
+  /* Ajoute l'espace après le dernier champ, sans espacer les champs entre eux. */
   margin-top: 1.08rem;
-  border: none; /* Supprime le contour natif du bouton. */
   border-radius: 1.06131rem;
-  background: var(--color-accent); /* Applique le rose d'accent du thème. */
-  color: var(
-    --color-pink-background
-  ); /* Colore le texte avec le rose clair du thème. */
-
+  background: var(--color-accent);
+  color: var(--color-pink-background);
   display: flex;
   padding: 0.53069rem 0.796rem;
   justify-content: center;
@@ -65,14 +70,19 @@
 }
 
 .reservation-button:active {
+  /* Inverse le fond et le texte pendant l'appui. */
   background: var(--color-pink-background);
   color: var(--color-accent);
 }
+
 .reservation {
+  /* Sert de repère à la bannière positionnée en absolu. */
   position: relative;
 }
+
 .reservation-cakes-banner {
   position: absolute;
+  /* La valeur négative fait dépasser la bannière sous la section. */
   bottom: -3rem;
   max-height: 8rem;
 }
@@ -83,21 +93,26 @@
     border-radius: 1.74069rem;
     border: 33.943px solid var(--color-blue-background);
   }
+
   .reservation-title {
     font-size: 3rem;
   }
+
   .reservation-label {
     font-size: 0.97913rem;
   }
+
   .reservation-input {
     height: 2.611rem;
     padding: 0 0.87031rem;
     font-size: 0.76156rem;
   }
+
   .reservation-button {
     align-self: center;
     padding: 0.87031rem 6.3125rem;
   }
+
   .reservation-cakes-banner {
     max-height: 12rem;
     bottom: -5rem;
