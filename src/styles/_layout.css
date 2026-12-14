@@ -43,7 +43,7 @@
   height: auto;
   min-height: 50px;
   overflow: hidden;
-  transform: translateY(-95%);
+  transform: translateY(-90%);
 }
 
 /* Garde la taille intrinsèque de la dentelle; le conteneur recadre l'excédent. */
